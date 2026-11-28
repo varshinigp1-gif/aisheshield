@@ -8,6 +8,7 @@
     "skipLibCheck": true,
     "noEmit": true,
     "types": ["node"]
+    "typeroots": ["./node_modules/@types"]
   },
   "include": ["server.ts", "src/**/*.ts"]
 }
