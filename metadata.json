@@ -1,0 +1,6 @@
+{
+  "name": "SheShield",
+  "description": "Check a threatening message or screenshot, keep tamper-evident evidence, optionally anchor a fingerprint on the Ethereum Sepolia testnet, and generate a complaint report PDF.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
